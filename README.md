@@ -34,13 +34,11 @@ pip install pynput
 🚀 Usage
 1. Clone the repository:
 
-bash
 git clone https://github.com/shivam15800/keylogger-project.git
 cd keylogger-project
 
 2. Run the script:
 
-bash
 python keylogger.py
 
 3. Use the GUI:
